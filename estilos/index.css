@@ -79,6 +79,19 @@ header h1{
     background-color: white;
 }
 
+#botao-baixar-curriculo{
+    background-color: var(--cor2);
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 20px;
+    color: var(--cor0);
+}
+#botao-baixar-curriculo:active{
+    background-color: var(--cor7);
+}
+
+
+/*==================== CORPO =======================*/
 
 section#informacoes{
     padding: 10px;
